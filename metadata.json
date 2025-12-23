@@ -1,0 +1,7 @@
+{
+  "name": "EcoWatch: Smart Energy Wastage Detector",
+  "description": "An AI-powered dashboard that monitors real-time building energy consumption, detects wastage in unoccupied zones, and uses Gemini to provide natural language explanations and automated remediation logs.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
